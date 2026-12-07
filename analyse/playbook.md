@@ -1,0 +1,53 @@
+# Playbook @ideas_andstuff
+
+Levend document. De analyse-routine werkt dit bij, de pipeline volgt het bij het schrijven van posts.
+Laatst bijgewerkt: 2026-12-07 (8 posts, ~2.700 views totaal, Buffer + TikTok Studio). Kleine dataset: zie het als hypotheses, niet als wetten.
+
+## Wat werkt (houden)
+1. **Nostalgie met emotie wint op likes.** "One more day of being a kid" haalde 31 van de 40 likes totaal (3,9% like-rate) en de langste kijktijd (4,8 sec). Alles zonder nostalgie zit rond 0 tot 1%.
+2. **Geld-dilemma's winnen op bereik en reacties.** "A whole year offline for $100k?" had de meeste views (867) en de enige reacties (3). Mensen willen hun keuze verdedigen.
+3. **Concreet jaartal in hook of caption** (2012) werkt. Mensen checken of het "hun" jaar is.
+
+## Wat niet werkt (stoppen)
+1. **Generieke A/B "pick one" zonder emotie** (bedroom, gaming vs cinema, Sunday): views maar geen likes. Kijkers swipen door zonder te voelen.
+2. **Vage lifestyle-POV** (eerste appartement): 201 views, 2 likes.
+3. **CTA "Follow for more daily choices"**: geeft geen reden om te volgen. Overal 0 shares.
+
+## Regels voor elke nieuwe post
+- **Combineer beide winnaars**: nostalgie (emotie, likes) + een keuze of dilemma (reacties). Voorbeeld: "Go back to 2012 for one week, or get £10k now?"
+- **Hook-slide**: jaartal of leeftijd + persoonlijk ("If you were a kid in 2012..."), maximaal 10 woorden.
+- **Slide 2 moet de swipe verdienen**: het eerste concrete herkenbare detail, geen intro.
+- **Laatste slide = reden om te volgen**: een serie (part 2, round 2, "your year next"), nooit alleen "follow for more".
+- **Share-trigger** in caption of laatste slide: "Send this to the friend who had one" of "Tag who you'd take back with you". Shares staan op 0, dat is de grootste groeihefboom.
+- **Comment-vraag** die met één woord of letter te beantwoorden is (A/B/C, een jaartal).
+- 3 tot 5 slides. Langere lijsten pas testen als de basis staat.
+- Altijd #AIgenerated en het AI-label aan.
+
+## Publiek (TikTok Studio, 7 dec)
+- **Het publiek is Brits, niet Amerikaans.** "One more day of being a kid": 72,6% Verenigd Koninkrijk. "$100k offline": 78% VK, maar 3,3% VS. Nederland ~2%.
+- Vrouw 56 tot 65%, grootste leeftijdsgroep 18-24 (36 tot 44%), daarna 25-34 (29%).
+- 99% van de views komt via Voor jou. Er is nog geen volgersbasis, elke post moet zelfstandig scoren.
+- Account: 9 volgers. Publieksgrafieken op accountniveau gaan pas open bij 100 volgers, per post zijn ze er wel.
+
+### Gevolgen voor content
+- **Britse nostalgie** werkt beter dan Amerikaanse: "Year 6", "half term", "school disco", "Christmas jumper day", "packed lunch", "the ice cream van". Geen merknamen.
+- **Bedragen in £**, niet in $ ("£10,000"), en Brits Engels ("mum", "favourite").
+- Doelgroep 18-24 betekent kind rond 2008-2014. Jaren 2010 tot 2014 raken het hardst.
+
+## Wat TikTok Studio extra laat zien
+- Nostalgiepost: **5 saves, 21,9% kijkt alles, 1 nieuwe volger**. Geld-dilemma: 0 saves, 9,5% kijkt alles, 0 volgers. Nostalgie bouwt dus echt het account, het dilemma alleen bereik.
+- Nostalgie piekt in de eerste 4 uur en stopt dan. Het dilemma bleef 28 uur druppelen. De eerste uren na posten bepalen alles, dus posten op het moment dat het publiek wakker is.
+
+## Tijden
+- Brits publiek = 1 uur achter op NL. Beste vensters (VK-tijd): 07:00-09:00, 12:00-13:00, 18:00-22:00.
+- **Plan in NL-tijd: 08:30, 13:00 en 20:00.** Het avondslot (20:00 NL = 19:00 VK) krijgt de sterkste post.
+- 09:00 NL en 12:00 NL werkten al, dat klopt met dit beeld.
+
+## Trends om nu te benutten (december 2026)
+- **Jaar-recap / "a random day in..."**: terugblik per maand, past perfect als "a random day in 2012" nostalgie-slideshow.
+- **"Every type of..."** slideshows (één type persoon per slide, inside joke). Bijv. "Every type of kid on the last day before Christmas break".
+- **"Send it to them"** slideshows: eerste slide noemt voor wie het is. Direct share-gedreven.
+- **2000s-nostalgie audio**: Avril Lavigne "I'm With You" wordt nu veel gebruikt. Kerst: Mariah Carey "All I Want for Christmas Is You".
+- **"2016 is back"**: 2016-nostalgie (Pokémon Go, bottle flip, mannequin challenge, Snapchat-filters) liep heel 2026. Goed voor een eigen reeks.
+
+Bronnen trends: [newengen.com december 2026](https://newengen.com/insights/tiktok-trends/), [offcamera.ai slideshow trends](https://offcamera.ai/guides/tiktok-slideshow-trends), [Wikipedia: 2026 is the new 2016](https://en.wikipedia.org/wiki/2026_is_the_new_2016).
