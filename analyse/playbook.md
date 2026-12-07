@@ -1,7 +1,7 @@
 # Playbook @ideas_andstuff
 
 Levend document. De analyse-routine werkt dit bij, de pipeline volgt het bij het schrijven van posts.
-Laatst bijgewerkt: 2026-12-07 (8 posts, ~2.700 views totaal). Kleine dataset: zie het als hypotheses, niet als wetten.
+Laatst bijgewerkt: 2026-12-07 (8 posts, ~2.700 views totaal, Buffer + TikTok Studio). Kleine dataset: zie het als hypotheses, niet als wetten.
 
 ## Wat werkt (houden)
 1. **Nostalgie met emotie wint op likes.** "One more day of being a kid" haalde 31 van de 40 likes totaal (3,9% like-rate) en de langste kijktijd (4,8 sec). Alles zonder nostalgie zit rond 0 tot 1%.
@@ -14,7 +14,7 @@ Laatst bijgewerkt: 2026-12-07 (8 posts, ~2.700 views totaal). Kleine dataset: zi
 3. **CTA "Follow for more daily choices"**: geeft geen reden om te volgen. Overal 0 shares.
 
 ## Regels voor elke nieuwe post
-- **Combineer beide winnaars**: nostalgie (emotie, likes) + een keuze of dilemma (reacties). Voorbeeld: "Go back to 2012 for one week, or get $10k now?"
+- **Combineer beide winnaars**: nostalgie (emotie, likes) + een keuze of dilemma (reacties). Voorbeeld: "Go back to 2012 for one week, or get £10k now?"
 - **Hook-slide**: jaartal of leeftijd + persoonlijk ("If you were a kid in 2012..."), maximaal 10 woorden.
 - **Slide 2 moet de swipe verdienen**: het eerste concrete herkenbare detail, geen intro.
 - **Laatste slide = reden om te volgen**: een serie (part 2, round 2, "your year next"), nooit alleen "follow for more".
@@ -23,10 +23,25 @@ Laatst bijgewerkt: 2026-12-07 (8 posts, ~2.700 views totaal). Kleine dataset: zi
 - 3 tot 5 slides. Langere lijsten pas testen als de basis staat.
 - Altijd #AIgenerated en het AI-label aan.
 
-## Tijden (nog te testen)
-- Alle posts gingen tussen 09:00 en 21:30 NL-tijd. Voor een Amerikaans publiek is 09:00 NL midden in de nacht, toch scoorden de 09:00 en 12:00 posts het best. Dat suggereert dat een groot deel van het publiek in Europa zit, of dat de tijd minder uitmaakt dan de inhoud.
-- **Test deze week**: één post per dag op 01:00 NL (19:00 New York). Vergelijk na 7 dagen.
-- Open vraag voor Kaya: TikTok-app > Analytics > Viewers > Locaties. Eén screenshot vertelt welk land de baas is.
+## Publiek (TikTok Studio, 7 dec)
+- **Het publiek is Brits, niet Amerikaans.** "One more day of being a kid": 72,6% Verenigd Koninkrijk. "$100k offline": 78% VK, maar 3,3% VS. Nederland ~2%.
+- Vrouw 56 tot 65%, grootste leeftijdsgroep 18-24 (36 tot 44%), daarna 25-34 (29%).
+- 99% van de views komt via Voor jou. Er is nog geen volgersbasis, elke post moet zelfstandig scoren.
+- Account: 9 volgers. Publieksgrafieken op accountniveau gaan pas open bij 100 volgers, per post zijn ze er wel.
+
+### Gevolgen voor content
+- **Britse nostalgie** werkt beter dan Amerikaanse: "Year 6", "half term", "school disco", "Christmas jumper day", "packed lunch", "the ice cream van". Geen merknamen.
+- **Bedragen in £**, niet in $ ("£10,000"), en Brits Engels ("mum", "favourite").
+- Doelgroep 18-24 betekent kind rond 2008-2014. Jaren 2010 tot 2014 raken het hardst.
+
+## Wat TikTok Studio extra laat zien
+- Nostalgiepost: **5 saves, 21,9% kijkt alles, 1 nieuwe volger**. Geld-dilemma: 0 saves, 9,5% kijkt alles, 0 volgers. Nostalgie bouwt dus echt het account, het dilemma alleen bereik.
+- Nostalgie piekt in de eerste 4 uur en stopt dan. Het dilemma bleef 28 uur druppelen. De eerste uren na posten bepalen alles, dus posten op het moment dat het publiek wakker is.
+
+## Tijden
+- Brits publiek = 1 uur achter op NL. Beste vensters (VK-tijd): 07:00-09:00, 12:00-13:00, 18:00-22:00.
+- **Plan in NL-tijd: 08:30, 13:00 en 20:00.** Het avondslot (20:00 NL = 19:00 VK) krijgt de sterkste post.
+- 09:00 NL en 12:00 NL werkten al, dat klopt met dit beeld.
 
 ## Trends om nu te benutten (december 2026)
 - **Jaar-recap / "a random day in..."**: terugblik per maand, past perfect als "a random day in 2012" nostalgie-slideshow.

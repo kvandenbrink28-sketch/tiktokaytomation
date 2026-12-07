@@ -1,7 +1,7 @@
-post_id,geplaatst_nl,format,thema,hook_samenvatting,views,likes,comments,shares,avg_watch_sec,like_rate_pct,gemeten_op
+post_id,geplaatst_nl,format,thema,hook_samenvatting,views,likes,comments,shares,avg_watch_sec,like_rate_pct,gemeten_op,saves,nieuwe_volgers,volledig_bekeken_pct,top_land
 6b1689764efc3741873f0a54,2026-12-04 12:45,pick-one,interieur,Choose ONE bedroom for life,9,0,0,0,3.30,0.0,2026-12-07
-6b1689764efc3741873f0aa2,2026-12-06 09:04,what-if,dilemma geld,A whole year offline for $100k?,867,2,3,0,2.89,0.2,2026-12-07
-6b1689764efc3741873f0a5a,2026-12-06 12:05,what-if nostalgie,nostalgie 2012,One more day of being a kid,792,31,0,0,4.78,3.9,2026-12-07
+6b1689764efc3741873f0aa2,2026-12-06 09:04,what-if,dilemma geld,A whole year offline for $100k?,867,2,3,0,2.89,0.2,2026-12-07,0,0,9.5,VK 78.0%
+6b1689764efc3741873f0a5a,2026-12-06 12:05,what-if nostalgie,nostalgie 2012,One more day of being a kid,792,31,0,0,4.78,3.9,2026-12-07,5,1,21.9,VK 72.6%
 6b1689764efc3741873f0a5c,2026-12-06 15:05,pick-one,gaming vs cinema,Which one are you taking? A or B,456,1,0,0,2.75,0.2,2026-12-07
 6b1689764efc3741873f0a52,2026-12-06 17:03,pick-one,lifestyle,Mountain breakfast or gaming Sunday,181,2,0,0,2.14,1.1,2026-12-07
 6b1689764efc3741873f0a58,2026-12-06 19:07,pov,eerste appartement,Moments worth more than money,201,2,0,0,2.59,1.0,2026-12-07

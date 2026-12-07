@@ -8,8 +8,8 @@ Status: `nieuw` | `gebruikt (...)` | `afgewezen (reden)`
 
 ## 1. Go back or get paid · nieuw
 Combinatie van beide winnaars (nostalgie + geld-dilemma).
-- Hook: "Relive one week of 2012 OR get $10,000 today?"
-- Slides: 2012-slaapkamer met oude tablet, schoolplein in de winter, oud gezinscomputertje, laatste slide "Comment 2012 or 10K. Part 2: 2016 vs $10K"
+- Hook: "Relive one week of 2012 OR get £10,000 today?"
+- Slides: 2012-slaapkamer met oude tablet, schoolplein in de winter, oud gezinscomputertje, laatste slide "Comment 2012 or £10K. Part 2: 2016 vs £10K"
 - Caption: "Be honest. Which one? Send this to the friend you'd take back with you 👇"
 - Audio: Avril Lavigne "I'm With You" (trending, 2000s nostalgie)
 
