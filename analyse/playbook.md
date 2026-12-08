@@ -1,7 +1,7 @@
 # Playbook @ideas_andstuff
 
 Levend document. De analyse-routine werkt dit bij, de pipeline volgt het bij het schrijven van posts.
-Laatst bijgewerkt: 2026-12-07 (8 posts, ~2.700 views totaal, Buffer + TikTok Studio). Kleine dataset: zie het als hypotheses, niet als wetten.
+Laatst bijgewerkt: 2026-12-08 (14 posts, ~3.700 views totaal, Buffer + TikTok publiek via vidIQ). Kleine dataset: zie het als hypotheses, niet als wetten.
 
 ## Wat werkt (houden)
 1. **Nostalgie met emotie wint op likes.** "One more day of being a kid" haalde 31 van de 40 likes totaal (3,9% like-rate) en de langste kijktijd (4,8 sec). Alles zonder nostalgie zit rond 0 tot 1%.
@@ -42,6 +42,12 @@ Laatst bijgewerkt: 2026-12-07 (8 posts, ~2.700 views totaal, Buffer + TikTok Stu
 - Brits publiek = 1 uur achter op NL. Beste vensters (VK-tijd): 07:00-09:00, 12:00-13:00, 18:00-22:00.
 - **Plan in NL-tijd: 08:30, 13:00 en 20:00.** Het avondslot (20:00 NL = 19:00 VK) krijgt de sterkste post.
 - 09:00 NL en 12:00 NL werkten al, dat klopt met dit beeld.
+
+## Lessen 8 december
+- **7 posts op één dag gaf geen extra bereik.** Elke post van 7 dec bleef hangen op 180 tot 200 views (de eerste testbatch van TikTok), en de twee avondposts (20:01 en 21:54) stonden na 11 tot 13 uur nog op 1 view. Hypothese: te veel posts kort na elkaar, of de posts zitten in review. Liever 3 sterke posts per dag op de vaste tijden dan 7 middelmatige.
+- **Nostalgie blijft de enige die likes haalt**: "Friday felt like freedom (2014)" 6 likes (3,3%), retro tech A/B/C/D gaf de eerste share en save ooit. De A/B "pick one" zonder nostalgie (desk setup) weer 0 likes. Dat is nu 5 van 5: stoppen met A/B zonder jeugdherinnering.
+- **Wat in het VK nu uitbreekt (vidIQ outliers, laatste 3 weken)**: heel specifieke Britse basisschool-herinneringen. "Wet play in British primary school" 1,3M, "Black shoe, black shoe" 235K, "primary school desserts" 193K, "last week of term before Christmas" 164K, "going on holiday as a British 2000s kid" (caravanpark) 648K. Hoe specifieker het schoolmoment, hoe beter. Algemene "childhood" is te vaag.
+- **Audio voor nostalgie-slideshows**: "Erica Western Teleport" (Emperor X) en George Michael "Cowboys and Angels" groeien, vaak onder herinnerings-montages.
 
 ## Trends om nu te benutten (december 2026)
 - **Jaar-recap / "a random day in..."**: terugblik per maand, past perfect als "a random day in 2012" nostalgie-slideshow.
