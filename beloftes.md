@@ -2,7 +2,7 @@
 
 Elke dagelijkse run: lees dit, verwerk open beloftes in de posts van de genoemde dag, en vink af.
 
-- [ ] 9 dec: "Boxing Day in 2010" (belofte uit 8 dec 19:00, p5)
+- [x] ~~9 dec: "Boxing Day in 2010"~~ vervallen: 8 dec p5 (selection box) vervangen door Sister replay-video, staat als draft
 - [x] ~~9 dec of later: "Signs part 2"~~ vervallen: 8 dec p6 niet gepost (Kaya: 4 per dag), staat als draft in Buffer
 - [ ] 10 dec: "Part 2" Christmas gadget (staat al ingepland, 2026-12-10/p2)
 - [ ] 11 dec: "A random day in 2016" (belofte uit 10 dec 20:00, p3)
