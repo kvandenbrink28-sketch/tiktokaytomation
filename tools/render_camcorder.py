@@ -34,5 +34,5 @@ lst = os.path.join(tmp, "l.txt")
 open(lst,"w").write("".join(f"file '{p}'\n" for p in parts))
 subprocess.run(["ffmpeg","-y","-loglevel","error","-f","concat","-safe","0","-i",lst,
                 "-f","lavfi","-i","anullsrc=r=44100:cl=stereo","-shortest",
-                "-c:v","libx264","-crf","20","-pix_fmt","yuv420p","-c:a","aac","-movflags","+faststart",out], check=True)
+                "-c:v","libx264","-crf","27","-pix_fmt","yuv420p","-c:a","aac","-movflags","+faststart",out], check=True)
 print("ok", out)
