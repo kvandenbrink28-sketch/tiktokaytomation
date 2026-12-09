@@ -1,7 +1,7 @@
 # Playbook @ideas_andstuff
 
 Levend document. De analyse-routine werkt dit bij, de pipeline volgt het bij het schrijven van posts.
-Laatst bijgewerkt: 2026-12-08 (14 posts, ~3.700 views totaal, Buffer + TikTok publiek via vidIQ). Kleine dataset: zie het als hypotheses, niet als wetten.
+Laatst bijgewerkt: 2026-12-09 (18 posts, ~3.700 views totaal, 11 volgers, Buffer + TikTok publiek via vidIQ). Kleine dataset: zie het als hypotheses, niet als wetten.
 
 ## Wat werkt (houden)
 1. **Nostalgie met emotie wint op likes.** "One more day of being a kid" haalde 31 van de 40 likes totaal (3,9% like-rate) en de langste kijktijd (4,8 sec). Alles zonder nostalgie zit rond 0 tot 1%.
@@ -53,6 +53,13 @@ Laatst bijgewerkt: 2026-12-08 (14 posts, ~3.700 views totaal, Buffer + TikTok pu
 - **Nostalgie blijft de enige die likes haalt**: "Friday felt like freedom (2014)" 6 likes (3,3%), retro tech A/B/C/D gaf de eerste share en save ooit. De A/B "pick one" zonder nostalgie (desk setup) weer 0 likes. Dat is nu 5 van 5: stoppen met A/B zonder jeugdherinnering.
 - **Wat in het VK nu uitbreekt (vidIQ outliers, laatste 3 weken)**: heel specifieke Britse basisschool-herinneringen. "Wet play in British primary school" 1,3M, "Black shoe, black shoe" 235K, "primary school desserts" 193K, "last week of term before Christmas" 164K, "going on holiday as a British 2000s kid" (caravanpark) 648K. Hoe specifieker het schoolmoment, hoe beter. Algemene "childhood" is te vaag.
 - **Audio voor nostalgie-slideshows**: "Erica Western Teleport" (Emperor X) en George Michael "Cowboys and Angels" groeien, vaak onder herinnerings-montages.
+
+## Lessen 9 december
+- **De rem zit er nog steeds op, en de 1-post-regel is niet gevolgd.** Op 8 december gingen er 4 posts live (09:03, 09:43, 12:04, 15:05) via minstens twee routes, terwijl de regel "1 per dag, alleen Buffer" al stond. Alle vier bleven op 3 tot 9 views. Elke post sinds 7 dec 20:00 zit onder de 10 views.
+- **De content is niet het probleem.** Per view scoren de nieuwe posts juist hoog: "song on the bus ride home" 9 views, 2 likes, 4 comments, 1 share. Like-rate 20 tot 33% op alle 8-dec-posts. TikTok geeft gewoon geen testpubliek meer.
+- **Herstelplan**: 2 dagen niets posten (9 en 10 dec), daarna 1 post per dag via Buffer met AI-label aan, minimaal 48 uur volhouden voordat er een tweede slot bijkomt. Niet verwijderen of opnieuw uploaden, dat oogt als spam.
+- **Bio past niet bij de content.** Bio zegt nog "Dream spaces & cozy vibes, pick your perfect room". Nieuw voorstel: "British childhood, one memory a day 🇬🇧 Send it to your Year 6 best mate". Profielfoto (slaapkamer) mag blijven tot de shop-fase.
+- **Statische slideshows kunnen klein account dragen.** Een Christingle-slideshow van een account met 666 volgers haalde 1,3M (13x mediaan) met één zin: "just wanna be 5 making a christingle". Kort, emotioneel, één heel specifiek Brits schoolmoment.
 
 ## Trends om nu te benutten (december 2026)
 - **Jaar-recap / "a random day in..."**: terugblik per maand, past perfect als "a random day in 2012" nostalgie-slideshow.
