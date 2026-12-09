@@ -57,7 +57,7 @@ Laatst bijgewerkt: 2026-12-09 (18 posts, ~3.700 views totaal, 11 volgers, Buffer
 ## Lessen 9 december
 - **De rem zit er nog steeds op, en de 1-post-regel is niet gevolgd.** Op 8 december gingen er 4 posts live (09:03, 09:43, 12:04, 15:05) via minstens twee routes, terwijl de regel "1 per dag, alleen Buffer" al stond. Alle vier bleven op 3 tot 9 views. Elke post sinds 7 dec 20:00 zit onder de 10 views.
 - **De content is niet het probleem.** Per view scoren de nieuwe posts juist hoog: "song on the bus ride home" 9 views, 2 likes, 4 comments, 1 share. Like-rate 20 tot 33% op alle 8-dec-posts. TikTok geeft gewoon geen testpubliek meer.
-- **Herstelplan**: 2 dagen niets posten (9 en 10 dec), daarna 1 post per dag via Buffer met AI-label aan, minimaal 48 uur volhouden voordat er een tweede slot bijkomt. Niet verwijderen of opnieuw uploaden, dat oogt als spam.
+- **Herstelplan (besluit Kaya, 9 dec)**: de 3 ingeplande Buffer-posts blijven staan (9 dec 20:00, 10 dec 13:00 en 20:00). Daarna 1 post per dag om 20:00 NL via Buffer, AI-label aan. Geen posts via andere routes. Niet verwijderen of opnieuw uploaden, dat oogt als spam.
 - **Bio past niet bij de content.** Bio zegt nog "Dream spaces & cozy vibes, pick your perfect room". Nieuw voorstel: "British childhood, one memory a day 🇬🇧 Send it to your Year 6 best mate". Profielfoto (slaapkamer) mag blijven tot de shop-fase.
 - **Statische slideshows kunnen klein account dragen.** Een Christingle-slideshow van een account met 666 volgers haalde 1,3M (13x mediaan) met één zin: "just wanna be 5 making a christingle". Kort, emotioneel, één heel specifiek Brits schoolmoment.
 
