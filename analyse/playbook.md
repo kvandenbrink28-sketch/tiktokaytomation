@@ -43,6 +43,11 @@ Laatst bijgewerkt: 2026-12-08 (14 posts, ~3.700 views totaal, Buffer + TikTok pu
 - **Plan in NL-tijd: 08:30, 13:00 en 20:00.** Het avondslot (20:00 NL = 19:00 VK) krijgt de sterkste post.
 - 09:00 NL en 12:00 NL werkten al, dat klopt met dit beeld.
 
+## Diagnose views 9 december
+- Vanaf 7 dec 20:00 krijgt elke post 1 tot 9 views, op alle formats en via alle routes (Buffer, Metricool, direct). Daarvoor haalde elke post 180 tot 200. Waarschijnlijke oorzaak: accountrem door te veel posten op een nieuw account (18 posts in 3 dagen, 7 op één dag, via 3 tools).
+- **Regel**: maximaal 1 post per dag tot de views terug zijn op ~200, daarna 2. Eén tool (Buffer). Geen dubbele posts.
+- **AI-label**: posts via Buffer stonden met `isAiGenerated: false` (alleen de hashtag). Altijd `metadata.tiktok.isAiGenerated = true` zetten.
+
 ## Lessen 8 december
 - **7 posts op één dag gaf geen extra bereik.** Elke post van 7 dec bleef hangen op 180 tot 200 views (de eerste testbatch van TikTok), en de twee avondposts (20:01 en 21:54) stonden na 11 tot 13 uur nog op 1 view. Hypothese: te veel posts kort na elkaar, of de posts zitten in review. Liever 3 sterke posts per dag op de vaste tijden dan 7 middelmatige.
 - **Nostalgie blijft de enige die likes haalt**: "Friday felt like freedom (2014)" 6 likes (3,3%), retro tech A/B/C/D gaf de eerste share en save ooit. De A/B "pick one" zonder nostalgie (desk setup) weer 0 likes. Dat is nu 5 van 5: stoppen met A/B zonder jeugdherinnering.
