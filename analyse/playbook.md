@@ -1,7 +1,7 @@
 # Playbook @ideas_andstuff
 
 Levend document. De analyse-routine werkt dit bij, de pipeline volgt het bij het schrijven van posts.
-Laatst bijgewerkt: 2026-12-09 (18 posts, ~3.700 views totaal, 11 volgers, Buffer + TikTok publiek via vidIQ). Kleine dataset: zie het als hypotheses, niet als wetten.
+Laatst bijgewerkt: 2026-12-10 (19 posts, ~3.900 views totaal, 11 volgers, Buffer + TikTok publiek via vidIQ). Kleine dataset: zie het als hypotheses, niet als wetten.
 
 ## Wat werkt (houden)
 1. **Nostalgie met emotie wint op likes.** "One more day of being a kid" haalde 31 van de 40 likes totaal (3,9% like-rate) en de langste kijktijd (4,8 sec). Alles zonder nostalgie zit rond 0 tot 1%.
@@ -60,6 +60,12 @@ Laatst bijgewerkt: 2026-12-09 (18 posts, ~3.700 views totaal, 11 volgers, Buffer
 - **Herstelplan (besluit Kaya, 9 dec)**: de 3 ingeplande Buffer-posts blijven staan (9 dec 20:00, 10 dec 13:00 en 20:00). Daarna 1 post per dag om 20:00 NL via Buffer, AI-label aan. Geen posts via andere routes. Niet verwijderen of opnieuw uploaden, dat oogt als spam.
 - **Bio past niet bij de content.** Bio zegt nog "Dream spaces & cozy vibes, pick your perfect room". Nieuw voorstel: "British childhood, one memory a day 🇬🇧 Send it to your Year 6 best mate". Profielfoto (slaapkamer) mag blijven tot de shop-fase.
 - **Statische slideshows kunnen klein account dragen.** Een Christingle-slideshow van een account met 666 volgers haalde 1,3M (13x mediaan) met één zin: "just wanna be 5 making a christingle". Kort, emotioneel, één heel specifiek Brits schoolmoment.
+
+## Lessen 10 december
+- **De rem is eraf.** De eerste post na ruim een dag pauze (9 dec 20:05, retro tech 2008, via Buffer met AI-label aan) haalde 192 views en 7 likes (3,6%). Dat is weer het oude testniveau van ~190. Alle posts van 8 dec bleven op 3 tot 11. Pauze + 1 post via één route + AI-label werkt: **niet terugschakelen naar meer posts per dag voordat drie posts op rij boven de 150 komen.**
+- **Retro tech blijft een bodem, geen uitschieter.** 7 likes maar 0 saves, 0 shares, 0 comments, ondanks "Send this to the friend who had all three". De share-trigger werkt alleen als de slide een persoon oproept (Year 6 best mate, sister, bus ride: die kregen wel shares). Voorwerpen alleen roepen geen persoon op.
+- **Wat deze week uitbreekt (vidIQ, VK-nostalgie)**: statische slideshow "bring back when we had a secret place in the forest" (34M, account 7.500 volgers), "Christmas at grandma's house" (451K), Britse caravanpark-montage (596K, account 920 volgers), "Christmas Eve in the 00s" (208K, VK). Patroon: één warme plek of één avond, geen lijst met spullen.
+- **Seizoen**: Christmas Jumper Day is vandaag (10 dec), scholen sluiten vrijdag 18 december. Kerstavond- en Nan's-house-content tot 24 december inplannen.
 
 ## Trends om nu te benutten (december 2026)
 - **Jaar-recap / "a random day in..."**: terugblik per maand, past perfect als "a random day in 2012" nostalgie-slideshow.
