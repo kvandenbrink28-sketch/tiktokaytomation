@@ -6,6 +6,42 @@ Status: `nieuw` | `gebruikt (...)` | `afgewezen (reden)`
 
 ---
 
+## A. A random day in 2016 (if you were in Year 7) · nieuw
+**Belofte nakomen**: de post van 10 dec eindigde met "Follow. Tomorrow: a random day in 2016". Eerstvolgend vrij slot. Zelfde format als "random day in 2012" (beste kijktijd tot nu toe: 5,9 sec).
+- Hook: "A random day in 2016 (if you were in Year 7)"
+- Slides: blazer drie maten te groot bij de bushalte, bottle flip op de kantinetafel tot de dinnerlady iets zei, iedereen bevroren in een mannequin-pose tijdens form time, om 21:00 nog door het park lopen op zoek naar monsters op je telefoon, dog-filter selfie in bed
+- Laatste slide: "Follow. Next: a random day in 2008"
+- Caption: "Send this to who you walked round the park with every night 📱 #2016 #ukschool #nostalgia #AIgenerated"
+- Audio: Everything On Fire (Maia Toakley), groeit onder "tijd gaat voorbij"-montages
+
+## B. Breakfast club before school was a luxury · nieuw
+VK-outlier van deze week: "who else used to love breakfast club before school" (188K, 8x mediaan). Nog niet als slideshow gedaan.
+- Hook: "If you went to breakfast club, you were living the high life"
+- Slides: toast in driehoekjes met een klein pakje boter, mini-pakjes sinaasappelsap met een rietje, de enige computer in de hoek die je om 7:45 mocht claimen, Connect 4 met drie missende fiches, de juf die nog in haar jas zat
+- Laatste slide: "Tag the one who was always there before you"
+- Caption: "Toast or cereal? Wrong answers only 👇 #breakfastclub #britishnostalgia #primaryschool #AIgenerated"
+
+## C. £100 now or one more school Christmas dinner? · nieuw
+Geld-dilemma (reacties) + nostalgie (likes). Kerstdiner op school valt meestal in de laatste week voor 18 december, dus plannen voor 15 tot 17 dec.
+- Hook: "£100 right now, or one more school Christmas dinner in Year 4?"
+- Slides: papieren kroontjes van crackers die niet knalden, kalkoen en jus in een vakjesbord, leraren die opscheppen met een kerstmuts op, kerstpudding die niemand at, kerstliedjes over de speakers in de aula
+- Laatste slide: "Comment £100 or DINNER. Round 2: £500"
+- Caption: "Send this to who sat across from you at the long table 🎄"
+
+## D. Every British girl has one Christmas Eve tradition she'll never drop · nieuw
+Vertaling van de "a girl will choose one ... and stick with it her whole life" outlier (642K) naar ons publiek (vrouw 18-24, VK). Verhaalformat met warme avond, geen voorwerpenlijst.
+- Hook: "Every British girl has ONE Christmas Eve tradition she'll never give up"
+- Slides (genummerd): 1. nieuwe pyjama van mum, 2. de Christmas Eve box met warme chocolademelk, 3. elk jaar dezelfde film op de bank, 4. stiekem bij je zus in bed slapen
+- Laatste slide: "Comment your number. Send this to your sister"
+- Audio: Erica Western Teleport (Emperor X), nog steeds de nr. 1 nostalgie-sound
+
+## E. Bring back the wooden park · nieuw
+VK-nostalgie-outlier "running around the wooden park when it was infested with wasps" (175K). Eén plek als verhaal, net als de den-outlier (34M).
+- Hook: "Bring back the wooden park after school"
+- Slides: houten klimkasteel met splinters, de bandenschommel waar vijf kinderen tegelijk op zaten, wespen bij de prullenbak, de ijscowagen met het liedje, "be home before it gets dark"
+- Laatste slide: "Send this to the one who got stuck at the top"
+- Caption: "Which park was yours? 👇 #ukchildhood #2000s #nostalgia #AIgenerated"
+
 ## 1. Christmas at Nan's in 2010 · nieuw
 VK-variant van de "Christmas at grandma's house" outlier (451K, 643x mediaan, 3 dec). Warm, specifiek, perfect voor het 20:00-slot in de laatste twee weken voor kerst.
 - Hook: "Christmas at Nan's house in 2010"

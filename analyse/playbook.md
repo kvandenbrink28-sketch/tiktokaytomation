@@ -1,7 +1,7 @@
 # Playbook @ideas_andstuff
 
 Levend document. De analyse-routine werkt dit bij, de pipeline volgt het bij het schrijven van posts.
-Laatst bijgewerkt: 2026-12-10 (19 posts, ~3.900 views totaal, 11 volgers, Buffer + TikTok publiek via vidIQ). Kleine dataset: zie het als hypotheses, niet als wetten.
+Laatst bijgewerkt: 2026-12-11 (22 posts, ~4.500 views totaal, 11 volgers, Buffer + TikTok publiek via vidIQ). Kleine dataset: zie het als hypotheses, niet als wetten.
 
 ## Wat werkt (houden)
 1. **Nostalgie met emotie wint op likes.** "One more day of being a kid" haalde 31 van de 40 likes totaal (3,9% like-rate) en de langste kijktijd (4,8 sec). Alles zonder nostalgie zit rond 0 tot 1%.
@@ -66,6 +66,12 @@ Laatst bijgewerkt: 2026-12-10 (19 posts, ~3.900 views totaal, 11 volgers, Buffer
 - **Retro tech blijft een bodem, geen uitschieter.** 7 likes maar 0 saves, 0 shares, 0 comments, ondanks "Send this to the friend who had all three". De share-trigger werkt alleen als de slide een persoon oproept (Year 6 best mate, sister, bus ride: die kregen wel shares). Voorwerpen alleen roepen geen persoon op.
 - **Wat deze week uitbreekt (vidIQ, VK-nostalgie)**: statische slideshow "bring back when we had a secret place in the forest" (34M, account 7.500 volgers), "Christmas at grandma's house" (451K), Britse caravanpark-montage (596K, account 920 volgers), "Christmas Eve in the 00s" (208K, VK). Patroon: één warme plek of één avond, geen lijst met spullen.
 - **Seizoen**: Christmas Jumper Day is vandaag (10 dec), scholen sluiten vrijdag 18 december. Kerstavond- en Nan's-house-content tot 24 december inplannen.
+
+## Lessen 11 december
+- **Het plafond is 200, niet de rem.** Vier posts op rij haalden 163 tot 215 views (retro tech, part 2, GTA, random day 2012), ook met 3 posts op 10 dec. De voorwaarde "drie posts boven 150" is gehaald, 2 posts per dag via Buffer mag weer. Maar geen enkele post komt uit de testpool: samen ~760 views, 0 shares, 0 nieuwe volgers (11, gelijk aan gisteren).
+- **Kijktijd is de hefboom.** "A random day in 2012" (5 slides, één dag als verhaal) had de langste kijktijd van alle nostalgieposts: 5,9 sec. De A/B/C-voorwerpenlijsten zitten op 4,0 tot 4,5 sec, de GTA-video (8 sec, niet-niche, direct in de app geplaatst) op 2,9. **Verhaal-slideshows (een dag, een avond, een plek) boven lijstjes met voorwerpen.**
+- **Een belofte op de laatste slide moet worden nagekomen.** "Follow. Tomorrow: a random day in 2016" stond op de post van 10 dec, maar 11 dec staat Secret Santa ingepland. Wie volgt voor de belofte en die niet krijgt, ontvolgt. De pipeline checkt de beloftes-lijst voordat ze een slot vult.
+- **Alleen via Buffer.** De GTA-post ging buiten Buffer om (via "network"). Houd het bij één route.
 
 ## Trends om nu te benutten (december 2026)
 - **Jaar-recap / "a random day in..."**: terugblik per maand, past perfect als "a random day in 2012" nostalgie-slideshow.
