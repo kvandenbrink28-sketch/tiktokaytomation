@@ -8,3 +8,7 @@ Elke dagelijkse run: lees dit, verwerk open beloftes in de posts van de genoemde
 - [ ] 11 dec: "A random day in 2016" (belofte uit 10 dec 20:00, p3)
 
 Let op: 8 dec 09:00, 12:00 en 15:00 staan in Metricool (door ChatGPT), niet in Buffer.
+
+## Nieuw door contentplanning 13-18 dec (pas actief zodra de post live is)
+- [ ] 13 dec 20:00 "A random day in 2008" komt de belofte uit de 2016-post na. Die post belooft zelf: "Next: a random day in 2014" (inplannen 19 of 20 dec).
+- [ ] 15 dec 20:00 "£100 vs school Christmas dinner" belooft "Round 2: £500". Staat klaar op 17 dec 13:00.
