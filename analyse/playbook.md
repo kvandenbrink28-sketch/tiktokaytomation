@@ -1,7 +1,7 @@
 # Playbook @ideas_andstuff
 
 Levend document. De analyse-routine werkt dit bij, de pipeline volgt het bij het schrijven van posts.
-Laatst bijgewerkt: 2026-12-07 (8 posts, ~2.700 views totaal, Buffer + TikTok Studio). Kleine dataset: zie het als hypotheses, niet als wetten.
+Laatst bijgewerkt: 2026-12-10 (19 posts, ~3.900 views totaal, 11 volgers, Buffer + TikTok publiek via vidIQ). Kleine dataset: zie het als hypotheses, niet als wetten.
 
 ## Wat werkt (houden)
 1. **Nostalgie met emotie wint op likes.** "One more day of being a kid" haalde 31 van de 40 likes totaal (3,9% like-rate) en de langste kijktijd (4,8 sec). Alles zonder nostalgie zit rond 0 tot 1%.
@@ -42,6 +42,30 @@ Laatst bijgewerkt: 2026-12-07 (8 posts, ~2.700 views totaal, Buffer + TikTok Stu
 - Brits publiek = 1 uur achter op NL. Beste vensters (VK-tijd): 07:00-09:00, 12:00-13:00, 18:00-22:00.
 - **Plan in NL-tijd: 08:30, 13:00 en 20:00.** Het avondslot (20:00 NL = 19:00 VK) krijgt de sterkste post.
 - 09:00 NL en 12:00 NL werkten al, dat klopt met dit beeld.
+
+## Diagnose views 9 december
+- Vanaf 7 dec 20:00 krijgt elke post 1 tot 9 views, op alle formats en via alle routes (Buffer, Metricool, direct). Daarvoor haalde elke post 180 tot 200. Waarschijnlijke oorzaak: accountrem door te veel posten op een nieuw account (18 posts in 3 dagen, 7 op één dag, via 3 tools).
+- **Regel**: maximaal 1 post per dag tot de views terug zijn op ~200, daarna 2. Eén tool (Buffer). Geen dubbele posts.
+- **AI-label**: posts via Buffer stonden met `isAiGenerated: false` (alleen de hashtag). Altijd `metadata.tiktok.isAiGenerated = true` zetten.
+
+## Lessen 8 december
+- **7 posts op één dag gaf geen extra bereik.** Elke post van 7 dec bleef hangen op 180 tot 200 views (de eerste testbatch van TikTok), en de twee avondposts (20:01 en 21:54) stonden na 11 tot 13 uur nog op 1 view. Hypothese: te veel posts kort na elkaar, of de posts zitten in review. Liever 3 sterke posts per dag op de vaste tijden dan 7 middelmatige.
+- **Nostalgie blijft de enige die likes haalt**: "Friday felt like freedom (2014)" 6 likes (3,3%), retro tech A/B/C/D gaf de eerste share en save ooit. De A/B "pick one" zonder nostalgie (desk setup) weer 0 likes. Dat is nu 5 van 5: stoppen met A/B zonder jeugdherinnering.
+- **Wat in het VK nu uitbreekt (vidIQ outliers, laatste 3 weken)**: heel specifieke Britse basisschool-herinneringen. "Wet play in British primary school" 1,3M, "Black shoe, black shoe" 235K, "primary school desserts" 193K, "last week of term before Christmas" 164K, "going on holiday as a British 2000s kid" (caravanpark) 648K. Hoe specifieker het schoolmoment, hoe beter. Algemene "childhood" is te vaag.
+- **Audio voor nostalgie-slideshows**: "Erica Western Teleport" (Emperor X) en George Michael "Cowboys and Angels" groeien, vaak onder herinnerings-montages.
+
+## Lessen 9 december
+- **De rem zit er nog steeds op, en de 1-post-regel is niet gevolgd.** Op 8 december gingen er 4 posts live (09:03, 09:43, 12:04, 15:05) via minstens twee routes, terwijl de regel "1 per dag, alleen Buffer" al stond. Alle vier bleven op 3 tot 9 views. Elke post sinds 7 dec 20:00 zit onder de 10 views.
+- **De content is niet het probleem.** Per view scoren de nieuwe posts juist hoog: "song on the bus ride home" 9 views, 2 likes, 4 comments, 1 share. Like-rate 20 tot 33% op alle 8-dec-posts. TikTok geeft gewoon geen testpubliek meer.
+- **Herstelplan (besluit Kaya, 9 dec)**: de 3 ingeplande Buffer-posts blijven staan (9 dec 20:00, 10 dec 13:00 en 20:00). Daarna 1 post per dag om 20:00 NL via Buffer, AI-label aan. Geen posts via andere routes. Niet verwijderen of opnieuw uploaden, dat oogt als spam.
+- **Bio past niet bij de content.** Bio zegt nog "Dream spaces & cozy vibes, pick your perfect room". Nieuw voorstel: "British childhood, one memory a day 🇬🇧 Send it to your Year 6 best mate". Profielfoto (slaapkamer) mag blijven tot de shop-fase.
+- **Statische slideshows kunnen klein account dragen.** Een Christingle-slideshow van een account met 666 volgers haalde 1,3M (13x mediaan) met één zin: "just wanna be 5 making a christingle". Kort, emotioneel, één heel specifiek Brits schoolmoment.
+
+## Lessen 10 december
+- **De rem is eraf.** De eerste post na ruim een dag pauze (9 dec 20:05, retro tech 2008, via Buffer met AI-label aan) haalde 192 views en 7 likes (3,6%). Dat is weer het oude testniveau van ~190. Alle posts van 8 dec bleven op 3 tot 11. Pauze + 1 post via één route + AI-label werkt: **niet terugschakelen naar meer posts per dag voordat drie posts op rij boven de 150 komen.**
+- **Retro tech blijft een bodem, geen uitschieter.** 7 likes maar 0 saves, 0 shares, 0 comments, ondanks "Send this to the friend who had all three". De share-trigger werkt alleen als de slide een persoon oproept (Year 6 best mate, sister, bus ride: die kregen wel shares). Voorwerpen alleen roepen geen persoon op.
+- **Wat deze week uitbreekt (vidIQ, VK-nostalgie)**: statische slideshow "bring back when we had a secret place in the forest" (34M, account 7.500 volgers), "Christmas at grandma's house" (451K), Britse caravanpark-montage (596K, account 920 volgers), "Christmas Eve in the 00s" (208K, VK). Patroon: één warme plek of één avond, geen lijst met spullen.
+- **Seizoen**: Christmas Jumper Day is vandaag (10 dec), scholen sluiten vrijdag 18 december. Kerstavond- en Nan's-house-content tot 24 december inplannen.
 
 ## Trends om nu te benutten (december 2026)
 - **Jaar-recap / "a random day in..."**: terugblik per maand, past perfect als "a random day in 2012" nostalgie-slideshow.
