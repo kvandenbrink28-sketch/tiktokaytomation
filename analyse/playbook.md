@@ -1,7 +1,7 @@
 # Playbook @ideas_andstuff
 
 Levend document. De analyse-routine werkt dit bij, de pipeline volgt het bij het schrijven van posts.
-Laatst bijgewerkt: 2026-12-11 (22 posts, ~4.500 views totaal, 11 volgers, Buffer + TikTok publiek via vidIQ). Kleine dataset: zie het als hypotheses, niet als wetten.
+Laatst bijgewerkt: 2026-12-12 (23 posts, ~4.700 views totaal, 11 volgers, Buffer + TikTok publiek via vidIQ). Kleine dataset: zie het als hypotheses, niet als wetten.
 
 ## Wat werkt (houden)
 1. **Nostalgie met emotie wint op likes.** "One more day of being a kid" haalde 31 van de 40 likes totaal (3,9% like-rate) en de langste kijktijd (4,8 sec). Alles zonder nostalgie zit rond 0 tot 1%.
@@ -73,11 +73,17 @@ Laatst bijgewerkt: 2026-12-11 (22 posts, ~4.500 views totaal, 11 volgers, Buffer
 - **Een belofte op de laatste slide moet worden nagekomen.** "Follow. Tomorrow: a random day in 2016" stond op de post van 10 dec, maar 11 dec staat Secret Santa ingepland. Wie volgt voor de belofte en die niet krijgt, ontvolgt. De pipeline checkt de beloftes-lijst voordat ze een slot vult.
 - **Alleen via Buffer.** De GTA-post ging buiten Buffer om (via "network"). Houd het bij één route.
 
+## Lessen 12 december
+- **Cadeaulijst zonder nostalgie: 0 likes.** "£10 Secret Santa" (6 slides met spullen, kantoorhumor) haalde 192 views, 0 likes, 0 shares, 3,5 sec kijktijd. Zelfde testpool van ~190 als de nostalgieposts, maar zij halen 5 tot 7 likes. Productlijsten (de latere TikTok Shop-vorm) werken pas als er een volgersbasis is die ons vertrouwt. **Tot 500 volgers geen cadeau- of productlijsten.** Wil je ze toch testen, verpak ze in nostalgie ("what £10 got you at the school Christmas fair in 2011").
+- **Volgers staan stil op 11 (twee dagen).** Geen enkele post sinds 6 dec heeft een volger opgeleverd. De bio verkoopt nog "dream spaces", dus wie op het profiel klikt na een nostalgiepost, ziet geen reden om te volgen. Bio aanpassen is de goedkoopste fix die nog openstaat.
+- **Uitschieters deze week blijven één plek of één moment**: caravanpark-montage 828K (account 1K volgers, 1.500x mediaan), Christingle 1,6M (680 volgers), "how exploring as a child felt" 122K (1,2K volgers), "Christmas Eve in the 00s" 213K. Kleine accounts breken door met precies ons format. Het plafond van 200 komt dus niet door accountgrootte maar door de hook.
+
 ## Trends om nu te benutten (december 2026)
 - **Jaar-recap / "a random day in..."**: terugblik per maand, past perfect als "a random day in 2012" nostalgie-slideshow.
 - **"Every type of..."** slideshows (één type persoon per slide, inside joke). Bijv. "Every type of kid on the last day before Christmas break".
 - **"Send it to them"** slideshows: eerste slide noemt voor wie het is. Direct share-gedreven.
 - **2000s-nostalgie audio**: Avril Lavigne "I'm With You" wordt nu veel gebruikt. Kerst: Mariah Carey "All I Want for Christmas Is You".
+- **Audio voor montage-slideshows (vidIQ, 12 dec)**: "Take A Minute" (K'NAAN remix) onder de caravanpark-outlier, "Wait" (M83) onder de buitenspeel-outlier, "Erica Western Teleport" blijft de nr. 1 nostalgie-sound.
 - **"2016 is back"**: 2016-nostalgie (Pokémon Go, bottle flip, mannequin challenge, Snapchat-filters) liep heel 2026. Goed voor een eigen reeks.
 
 Bronnen trends: [newengen.com december 2026](https://newengen.com/insights/tiktok-trends/), [offcamera.ai slideshow trends](https://offcamera.ai/guides/tiktok-slideshow-trends), [Wikipedia: 2026 is the new 2016](https://en.wikipedia.org/wiki/2026_is_the_new_2016).

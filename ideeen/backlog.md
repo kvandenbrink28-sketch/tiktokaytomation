@@ -6,6 +6,43 @@ Status: `nieuw` | `gebruikt (...)` | `afgewezen (reden)`
 
 ---
 
+## F. The school Christmas disco, 2012 · nieuw
+Eén avond als verhaal (beste kijktijd-format). Scholen sluiten vrijdag 18 december, discoweek is nu. Plannen voor 14 tot 18 dec.
+- Hook: "The Year 5 Christmas disco was the biggest night of 2012"
+- Slides: glitter op je wangen thuis gedaan door mum, de aula met de lichten uit en één discobal, 50p voor een zakje snoep en een glow stick, de slow dance waar niemand durfde, de jongens die alleen over de vloer gleden
+- Laatste slide: "Tag who you slow danced with. Be honest"
+- Caption: "Which song was on when the lights came on? 👇 #schooldisco #ukschool #2012 #nostalgia #AIgenerated"
+- Audio: Take A Minute (K'NAAN remix), onder de caravanpark-outlier van 828K
+
+## G. Circling the whole Christmas catalogue in 2010 · nieuw
+Share-trigger is een persoon (broer of zus), geen voorwerp. Geen merknaam noemen, gewoon "the catalogue".
+- Hook: "November 2010: you and your sister with the catalogue and one pen"
+- Slides: op de buik op het tapijt met de dikke catalogus, alles omcirkelen op de speelgoedpagina's, ruzie over wie de pen mag, mum die zegt "pick ONE", op kerstochtend precies niets van je lijst
+- Laatste slide: "Send this to the one who circled every page"
+- Caption: "What did you circle first? 👇 #christmas2010 #siblings #britishnostalgia #AIgenerated"
+
+## H. £200 now or one more nativity where you were Sheep 3? · nieuw
+Geld-dilemma (reacties) + Brits schoolmoment (likes). Nativity-week valt nu.
+- Hook: "£200 right now, or play Sheep 3 in the Year 2 nativity one more time?"
+- Slides: kostuum van een tea towel en een oud kussensloop, ouders die filmen op een camera zo groot als een broodrooster, de Mary die moest huilen, het ene zinnetje dat je weken had geoefend, mince pies in de aula na afloop
+- Laatste slide: "Comment £200 or SHEEP. Which part were you?"
+- Caption: "Send this to who got the part you wanted 🐑 #nativity #primaryschool #uk #AIgenerated"
+
+## I. Being off school poorly in 2011 · nieuw
+Geen seizoen, dus een buffer voor na de kerst. Eén dag als verhaal, sterk gedeeld gevoel.
+- Hook: "Off school poorly in 2011 was a whole experience"
+- Slides: dekbed mee naar de bank, daytime telly met tv-rechtszaken en verbouwingsprogramma's, flat lemonade en droge toast van mum, om 15:30 ineens beter zijn als je vrienden uit school komen, de volgende dag "are you okay now?" van de juf
+- Laatste slide: "Send this to the one who always stayed off on a Friday"
+- Caption: "Real poorly or faking it? 👇 #ukchildhood #2011 #nostalgia #AIgenerated"
+
+## J. Boxing Day at your auntie's, 2010 · nieuw
+Seizoensplek voor 26 dec (Boxing Day valt op zaterdag, maandag 28 dec is de vrije dag). Kan de oude belofte "Boxing Day in 2010" uit beloftes.md afvinken.
+- Hook: "Boxing Day at your auntie's in 2010"
+- Slides: in de auto met je nieuwe cadeau op schoot, alle neven en nichten in één kamer, koude kalkoensandwiches en een bak Quality Street-achtige snoepjes (geen merk in beeld), de volwassenen die in slaap vallen voor de film, om 22:00 slapend naar huis gedragen
+- Laatste slide: "Send this to your favourite cousin"
+- Caption: "Whose house was it in your family? 👇 #boxingday #christmas2010 #britishnostalgia #AIgenerated"
+- Audio: Wait (M83), onder de "how exploring as a child felt"-outlier
+
 ## A. A random day in 2016 (if you were in Year 7) · nieuw
 **Belofte nakomen**: de post van 10 dec eindigde met "Follow. Tomorrow: a random day in 2016". Eerstvolgend vrij slot. Zelfde format als "random day in 2012" (beste kijktijd tot nu toe: 5,9 sec).
 - Hook: "A random day in 2016 (if you were in Year 7)"
