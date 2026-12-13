@@ -1,7 +1,7 @@
 # Playbook @ideas_andstuff
 
 Levend document. De analyse-routine werkt dit bij, de pipeline volgt het bij het schrijven van posts.
-Laatst bijgewerkt: 2026-12-12 (23 posts, ~4.700 views totaal, 11 volgers, Buffer + TikTok publiek via vidIQ). Kleine dataset: zie het als hypotheses, niet als wetten.
+Laatst bijgewerkt: 2026-12-13 (24 posts, ~5.400 views totaal, 11 volgers (stand 12 dec), Buffer + TikTok publiek via vidIQ). Kleine dataset: zie het als hypotheses, niet als wetten.
 
 ## Wat werkt (houden)
 1. **Nostalgie met emotie wint op likes.** "One more day of being a kid" haalde 31 van de 40 likes totaal (3,9% like-rate) en de langste kijktijd (4,8 sec). Alles zonder nostalgie zit rond 0 tot 1%.
@@ -78,12 +78,19 @@ Laatst bijgewerkt: 2026-12-12 (23 posts, ~4.700 views totaal, 11 volgers, Buffer
 - **Volgers staan stil op 11 (twee dagen).** Geen enkele post sinds 6 dec heeft een volger opgeleverd. De bio verkoopt nog "dream spaces", dus wie op het profiel klikt na een nostalgiepost, ziet geen reden om te volgen. Bio aanpassen is de goedkoopste fix die nog openstaat.
 - **Uitschieters deze week blijven één plek of één moment**: caravanpark-montage 828K (account 1K volgers, 1.500x mediaan), Christingle 1,6M (680 volgers), "how exploring as a child felt" 122K (1,2K volgers), "Christmas Eve in the 00s" 213K. Kleine accounts breken door met precies ons format. Het plafond van 200 komt dus niet door accountgrootte maar door de hook.
 
+## Lessen 13 december
+- **Ook "girlhood" zonder jeugdherinnering haalt geen likes.** "Girlhood is a spectrum" (this-or-that over volwassen leven: Primark vs Zara, meal deal vs packed lunch) 188 views, 2 likes (1,1%), 0 shares, ondanks "Send this to the mate who's your opposite". Dat is de achtste A/B zonder nostalgie onder 1,5%. Nostalgie-verhalen zitten op 2,8 tot 4,3%. **De regel staat: elke post heeft een jeugdmoment uit 2008-2014, ook als het format een trend is.**
+- **Buffer-views zijn bij slideshows geen betrouwbare maat voor bereik.** Secret Santa sprong van 192 naar 707 views, maar het unieke bereik is 171 en de kijktijd zakte naar 2,0 sec. Dat zijn herhaalde loops van dezelfde mensen, geen nieuwe testpool. Vergelijk posts op bereik, likes per bereik en kijktijd, niet op views.
+- **vidIQ-credits zijn op tot 8 januari.** Volgers, saves en publieksland per post komen tot dan uit TikTok Studio (handmatig) of ontbreken.
+
 ## Trends om nu te benutten (december 2026)
 - **Jaar-recap / "a random day in..."**: terugblik per maand, past perfect als "a random day in 2012" nostalgie-slideshow.
 - **"Every type of..."** slideshows (één type persoon per slide, inside joke). Bijv. "Every type of kid on the last day before Christmas break".
 - **"Send it to them"** slideshows: eerste slide noemt voor wie het is. Direct share-gedreven.
 - **2000s-nostalgie audio**: Avril Lavigne "I'm With You" wordt nu veel gebruikt. Kerst: Mariah Carey "All I Want for Christmas Is You".
 - **Audio voor montage-slideshows (vidIQ, 12 dec)**: "Take A Minute" (K'NAAN remix) onder de caravanpark-outlier, "Wait" (M83) onder de buitenspeel-outlier, "Erica Western Teleport" blijft de nr. 1 nostalgie-sound.
+- **#90sChristmas / retro kerst (13 dec)**: klatergoud, zelfgemaakte versiering, Home Alone op VHS. Voor ons publiek (18-24) vertalen naar kerst thuis rond 2008-2012: dvd-box, tinsel aan de trapleuning, selection box.
+- **"I feel like I haven't done much this year"**: één foto per maand. Werkt als jeugdversie: één schoolmoment per maand van Year 6.
 - **"2016 is back"**: 2016-nostalgie (Pokémon Go, bottle flip, mannequin challenge, Snapchat-filters) liep heel 2026. Goed voor een eigen reeks.
 
-Bronnen trends: [newengen.com december 2026](https://newengen.com/insights/tiktok-trends/), [offcamera.ai slideshow trends](https://offcamera.ai/guides/tiktok-slideshow-trends), [Wikipedia: 2026 is the new 2016](https://en.wikipedia.org/wiki/2026_is_the_new_2016).
+Bronnen trends: [newengen.com december 2026](https://newengen.com/insights/tiktok-trends/), [offcamera.ai slideshow trends](https://offcamera.ai/guides/tiktok-slideshow-trends), [Wikipedia: 2026 is the new 2016](https://en.wikipedia.org/wiki/2026_is_the_new_2016), [startups.co.uk december 2026](https://startups.co.uk/news/social-media-trends-december-2026/), [inkl: #90sChristmas](https://www.inkl.com/news/tinsel-and-home-alone-back-in-style-as-tiktok-seeks-comfort-in-90schristmas).

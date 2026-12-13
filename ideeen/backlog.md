@@ -6,6 +6,35 @@ Status: `nieuw` | `gebruikt (...)` | `afgewezen (reden)`
 
 ---
 
+## K. The night before breaking up for Christmas, 2012 · nieuw
+Eén avond als verhaal (beste kijktijd-format). Plannen op **do 17 december 20:00**, de avond voor de meeste VK-scholen sluiten. Zet de serie op voor idee 4 (last day of term, 18 dec).
+- Hook: "The night before we broke up for Christmas (2012)"
+- Slides: rugzak met een bordspel van thuis erin voor de laatste dag, kaartje voor juf half ingevuld aan de keukentafel, kerstjumper klaargelegd op de stoel, wakker liggen met het licht van de overloop onder de deur
+- Laatste slide: "Tomorrow: the last day of term. Follow so you're not late."
+- Caption: "Who else brought a board game in and never played it? Send this to your Year 6 table 👇"
+- Audio: Mariah Carey "All I Want for Christmas Is You" (sped up) of "Erica Western Teleport"
+
+## L. Every month of Year 6 (if you were 10 in 2012) · nieuw
+Trend "I feel like I haven't done much this year" (één beeld per maand), maar dan als jeugd-recap. Verhaal over een jaar, past in de random-day-serie.
+- Hook: "Every month of Year 6 in 2012"
+- Slides (5): September nieuw etui en geslepen potloden, november sterretjes in de tuin op Bonfire Night, december herdertje in de nativity met een theedoek op je hoofd, februari sneeuwdag en school dicht, juli leavers' hoodie vol handtekeningen
+- Laatste slide: "Send this to whoever signed your leavers' hoodie"
+- Comment-vraag: "Which month was yours? Comment the month"
+
+## M. The snow day in December 2010 · nieuw
+Specifiek Brits moment (december 2010, scholen dicht door sneeuw). Eén dag als verhaal, sterk jaartal, share-trigger met een persoon.
+- Hook: "The day school shut for snow in December 2010"
+- Slides: de lokale radio afluisteren of jouw school op de lijst stond, twee paar sokken en plastic tasjes in je laarzen, sleeën op een dienblad van de keuken, sneeuwpop met een wortel uit de koelkast, warme chocolademelk met mum
+- Laatste slide: "Tag who you built the snowman with"
+- Audio: George Michael "Cowboys and Angels" of "Wait" (M83)
+
+## N. Dear Santa, it's me again (aged 9, 2011) · nieuw
+Trend "Dear Santa, I'm a..." omgedraaid naar nostalgie. Emotie + herkenning, sterke share naar broer of zus.
+- Hook: "Dear Santa, it's me again (aged 9, 2011)"
+- Slides: verlanglijst in gelpen met glitter, het lijstje met prijzen uit de catalogus erbij geschreven ("only £24.99"), het lijstje naast een mince pie en een wortel bij de open haard, slide 4 in volwassen handschrift: "Dear Santa, I'm 24 now. Can I just have that December back?"
+- Laatste slide: "Send this to the sibling who wrote theirs at the same table"
+- Comment-vraag: "What was top of your list? One word"
+
 ## F. The school Christmas disco, 2012 · nieuw
 Eén avond als verhaal (beste kijktijd-format). Scholen sluiten vrijdag 18 december, discoweek is nu. Plannen voor 14 tot 18 dec.
 - Hook: "The Year 5 Christmas disco was the biggest night of 2012"
