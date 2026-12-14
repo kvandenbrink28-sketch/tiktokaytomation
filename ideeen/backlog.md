@@ -6,6 +6,42 @@ Status: `nieuw` | `gebruikt (...)` | `afgewezen (reden)`
 
 ---
 
+## O. Year 6 Secret Santa had a £3 limit · nieuw
+Pakt het zoekwoord dat Secret Santa 688 bereik gaf, maar nu met een jeugdmoment (likes). Plannen **ma 14 of di 15 december 20:00**, nu iedereen Secret Santa zoekt.
+- Hook: "Year 6 Secret Santa had a £3 limit and we still went all out"
+- Slides: namen trekken uit een oud koekblik op juf haar bureau, met mum naar de winkel op de hoek met £3 in je hand, de set geurgelpennen die iedereen kreeg, de gum in de vorm van een hamburger die je "loved", de jongen die vergat iets mee te nemen
+- Laatste slide: "Send this to whoever pulled your name"
+- Comment-vraag: "What did you get? One word"
+- Caption: "£3 went so far in 2012 🎁 #secretsanta #year6 #ukschool #2012 #nostalgia #AIgenerated"
+
+## P. Counting your cards from the class Christmas post box, 2011 · nieuw
+Eén klein, heel specifiek Brits schoolmoment (de kerstpostbus in de klas). Share-trigger is een persoon.
+- Hook: "The class Christmas post box was a popularity contest (2011)"
+- Slides: een schoenendoos beplakt met inpakpapier en een gleuf, 30 kaartjes schrijven aan de keukentafel tot je hand pijn deed, de "post monitor" die ze rondbracht, je stapel tellen onder je tafel, het ene kaartje met glitter van je beste mate
+- Laatste slide: "Send this to the one who gave everyone a card but you"
+- Comment-vraag: "How many did you get? Comment a number"
+
+## Q. The present you made mum in Year 2 · nieuw
+Share-trigger naar mum (doelgroep vrouw 18-24 deelt met moeder). Emotie, sterk voor saves.
+- Hook: "The present you made mum in Year 2 is still on her tree"
+- Slides: zoutdeeg-ster met je handafdruk, kaart met watten als sneeuw en te veel lijm, alles verpakt in tissuepapier met drie meter plakband, mum die doet alsof ze verrast is, dezelfde ster 15 jaar later nog steeds aan de boom
+- Laatste slide: "Send this to your mum. Ask if she kept it"
+- Caption: "She definitely kept it 🥹 #christmas #mum #ukschool #nostalgia #AIgenerated"
+
+## R. Circling the Christmas telly guide, 2010 · nieuw
+#nostalgiacore en retro kerst (97M views). Eén voorwerp dat een ritueel en een persoon oproept, geen lijstje met spullen.
+- Hook: "Christmas 2010: the double telly guide and one felt-tip pen"
+- Slides: het dikke kerstnummer van de tv-gids op de salontafel, alles omcirkelen wat je wilde zien, ruzie over wie de afstandsbediening heeft, de kerstfilm die je al zes keer had gezien, op Boxing Day in slaap vallen op de bank
+- Laatste slide: "Tag who always hogged the remote"
+- Comment-vraag: "Which film did you circle first? 👇"
+
+## S. Walking home in the dark at half three, December 2011 · nieuw
+Eén moment als verhaal (beste kijktijd-format), sfeervol, past bij de laatste schoolweek.
+- Hook: "Walking home from school in the dark, December 2011"
+- Slides: om 15:30 al donker bij het schoolhek, adem als rookwolkjes, de eerste huizen met kerstverlichting tellen, vriezend gras op het voetbalveldje, thuis de verwarming aan en kindertelevisie met een toastje
+- Laatste slide: "Tag who you walked home with every day"
+- Audio: "Wait" (M83) of George Michael "Cowboys and Angels"
+
 ## K. The night before breaking up for Christmas, 2012 · nieuw
 Eén avond als verhaal (beste kijktijd-format). Plannen op **do 17 december 20:00**, de avond voor de meeste VK-scholen sluiten. Zet de serie op voor idee 4 (last day of term, 18 dec).
 - Hook: "The night before we broke up for Christmas (2012)"

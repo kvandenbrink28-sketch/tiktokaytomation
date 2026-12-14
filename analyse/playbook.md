@@ -83,6 +83,10 @@ Laatst bijgewerkt: 2026-12-13 (24 posts, ~5.400 views totaal, 11 volgers (stand 
 - **Buffer-views zijn bij slideshows geen betrouwbare maat voor bereik.** Secret Santa sprong van 192 naar 707 views, maar het unieke bereik is 171 en de kijktijd zakte naar 2,0 sec. Dat zijn herhaalde loops van dezelfde mensen, geen nieuwe testpool. Vergelijk posts op bereik, likes per bereik en kijktijd, niet op views.
 - **vidIQ-credits zijn op tot 8 januari.** Volgers, saves en publieksland per post komen tot dan uit TikTok Studio (handmatig) of ontbreken.
 
+## Lessen 14 december
+- **Correctie op 13 december: Secret Santa was geen loop, maar een tweede golf.** Het unieke bereik steeg van 171 naar 688 (views 1.074). Dat is het hoogste bereik van alle posts ooit, drie dagen na plaatsing. Toch 0 likes, 0 shares en de laagste kijktijd (1,7 sec). Les: **een seizoenszoekwoord dat mensen nu typen (Secret Santa) haalt de post uit de testpool van ~190, maar zonder jeugdmoment converteert dat bereik niet.** Volgende stap: hetzelfde zoekwoord in de hook, met een Brits schoolmoment eronder ("Year 6 Secret Santa, £3 limit").
+- **Op 13 december ging er niets live en de Buffer-wachtrij is leeg tot en met 16 december.** Elke dag zonder post kost testpool. De laatste schoolweek (scholen sluiten vrijdag 18 december) is het sterkste nostalgie-moment van het jaar en mag niet leeg blijven.
+
 ## Trends om nu te benutten (december 2026)
 - **Jaar-recap / "a random day in..."**: terugblik per maand, past perfect als "a random day in 2012" nostalgie-slideshow.
 - **"Every type of..."** slideshows (één type persoon per slide, inside joke). Bijv. "Every type of kid on the last day before Christmas break".
@@ -91,6 +95,7 @@ Laatst bijgewerkt: 2026-12-13 (24 posts, ~5.400 views totaal, 11 volgers (stand 
 - **Audio voor montage-slideshows (vidIQ, 12 dec)**: "Take A Minute" (K'NAAN remix) onder de caravanpark-outlier, "Wait" (M83) onder de buitenspeel-outlier, "Erica Western Teleport" blijft de nr. 1 nostalgie-sound.
 - **#90sChristmas / retro kerst (13 dec)**: klatergoud, zelfgemaakte versiering, Home Alone op VHS. Voor ons publiek (18-24) vertalen naar kerst thuis rond 2008-2012: dvd-box, tinsel aan de trapleuning, selection box.
 - **"I feel like I haven't done much this year"**: één foto per maand. Werkt als jeugdversie: één schoolmoment per maand van Year 6.
+- **#nostalgiacore en retro kerst (14 dec)**: #nostalgiacore haalde 97M views in 72 uur rond de kerstcampagnes, retro cadeaus +394%. Nostalgie blijft de golf tot oud en nieuw.
 - **"2016 is back"**: 2016-nostalgie (Pokémon Go, bottle flip, mannequin challenge, Snapchat-filters) liep heel 2026. Goed voor een eigen reeks.
 
-Bronnen trends: [newengen.com december 2026](https://newengen.com/insights/tiktok-trends/), [offcamera.ai slideshow trends](https://offcamera.ai/guides/tiktok-slideshow-trends), [Wikipedia: 2026 is the new 2016](https://en.wikipedia.org/wiki/2026_is_the_new_2016), [startups.co.uk december 2026](https://startups.co.uk/news/social-media-trends-december-2026/), [inkl: #90sChristmas](https://www.inkl.com/news/tinsel-and-home-alone-back-in-style-as-tiktok-seeks-comfort-in-90schristmas).
+Bronnen trends: [newengen.com december 2026](https://newengen.com/insights/tiktok-trends/), [offcamera.ai slideshow trends](https://offcamera.ai/guides/tiktok-slideshow-trends), [Wikipedia: 2026 is the new 2016](https://en.wikipedia.org/wiki/2026_is_the_new_2016), [startups.co.uk december 2026](https://startups.co.uk/news/social-media-trends-december-2026/), [inkl: #90sChristmas](https://www.inkl.com/news/tinsel-and-home-alone-back-in-style-as-tiktok-seeks-comfort-in-90schristmas), [Retail Times: TikTok kerstdata](https://retailtimes.co.uk/tiktok-data-shows-thoughtful-indulgence-gifts-set-to-be-top-choice-this-christmas/), [LBC: schoolvakantie 18 december](https://www.lbc.co.uk/article/when-schools-break-up-christmas-5HjdnkZ_2/).
