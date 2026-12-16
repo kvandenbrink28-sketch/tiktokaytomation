@@ -74,9 +74,12 @@ def main():
     inbox.mkdir(parents=True, exist_ok=True)
     mappen = sorted((d for d in inbox.iterdir() if d.is_dir() and not d.name.startswith(("_", "."))), key=kz.natural_key)
     if not mappen:
-        print(f"Inbox is leeg: {inbox}")
+        if not a.auto:
+            print(f"Inbox is leeg: {inbox}")
         return 0
 
+    if a.auto:
+        print(f"\n==== {time.strftime('%d-%m %H:%M')}")
     bezet = gebruikte_nummers(a.datum)
     doel = BASE / a.datum
     fouten = 0
