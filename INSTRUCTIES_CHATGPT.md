@@ -18,3 +18,16 @@ Je maakt de AI-beelden voor mijn TikTok-slideshows. Claude schrijft de posts en 
 6. Commit en push naar `main` met bericht `beelden <datum>`.
 
 Niet doen: niets publiceren of inplannen, geen teksten aanpassen, geen andere bestanden wijzigen.
+
+---
+
+## Video's en slides voor de Mac-inbox (nieuw, 16-12)
+
+Maak je een video of carrousel die klaar is om te posten? Zet hem dan niet los in Downloads, maar in een eigen map in `~/Downloads/TikTok/inbox/`:
+
+- Mapnaam = korte titel, beginnend met `EN`, bv. `EN XXL bottle price`. Geen datum of nummer, dat doet het script.
+- `video.mp4` (9:16), of de slides als `slide-1.jpg`, `slide-2.jpg`, ...
+- `caption.txt`: alleen de caption met hashtags, in het Engels. Bij een product begint hij met `Ad |`.
+- `notities.txt` (optioneel): product dat gekoppeld moet worden, geluid, prijscheck.
+
+Daarna draait Claude (of Kaya) `python3 ~/Documents/tiktok-scripts/inbox.py`. Dat geeft de post zijn naam `TT dd-mm #n ...`, zet hem in Foto's en iCloud Drive > TikTok en controleert dat beide er staan.
