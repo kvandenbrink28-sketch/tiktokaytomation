@@ -61,7 +61,13 @@ def details(txt: Path):
         return {}
     regels = [r.strip() for r in tekst.splitlines()]
     link = next((re.search(r"https?://\S+", r).group(0) for r in regels if re.search(r"https?://\S+", r)), "")
-    product = next((r for r in regels if r.lower().startswith(("product koppelen", "geen product"))), "")
+    product = ""
+    for i, r in enumerate(regels):
+        if r.lower().startswith(("product koppelen", "geen product")):
+            product = r
+            if r.lower().rstrip(":") == "product koppelen" and i + 1 < len(regels):
+                product = f"PRODUCT KOPPELEN: {regels[i + 1]}"
+            break
     instel = [r for r in regels if r.lower().startswith(("instellingen", "zet aan"))]
     caption = ""
     if "CAPTION" in tekst:
