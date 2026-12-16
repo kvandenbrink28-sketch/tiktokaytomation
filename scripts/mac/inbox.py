@@ -18,7 +18,7 @@ Gebruik:
   python3 scripts/mac/inbox.py --datum 17-12 # voor een andere dag
   python3 scripts/mac/inbox.py --dry-run     # laten zien wat er zou gebeuren
 """
-import argparse, re, shutil, sys
+import argparse, re, shutil, subprocess, sys, time
 from datetime import date
 from pathlib import Path
 
@@ -64,6 +64,8 @@ def main():
     ap.add_argument("--datum", default=date.today().strftime("%d-%m"), help="dd-mm, standaard vandaag")
     ap.add_argument("--inbox", default=str(INBOX))
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--auto", action="store_true",
+                    help="voor de automatische run: sla mappen over die net nog veranderd zijn en meld het resultaat")
     a = ap.parse_args()
     if not re.fullmatch(r"\d{2}-\d{2}", a.datum):
         sys.exit("--datum moet dd-mm zijn, bv. 17-12")
@@ -78,9 +80,14 @@ def main():
     bezet = gebruikte_nummers(a.datum)
     doel = BASE / a.datum
     fouten = 0
+    gelukt = []
     for src in mappen:
         media = sorted((f for f in src.iterdir() if f.suffix.lower() in kz.MEDIA_EXT and not f.name.startswith(".")), key=kz.natural_key)
         cap = src / "caption.txt"
+        if a.auto and time.time() - max(f.stat().st_mtime for f in [src, *src.iterdir()]) < 60:
+            print(f"\n## inbox/{src.name}: wordt nog geschreven, volgende ronde")
+            mappen = [m for m in mappen if m != src]
+            continue
         print(f"\n## inbox/{src.name}")
         if not media or not cap.exists():
             print("   !!  overgeslagen: " + ("geen video/slides" if not media else "caption.txt ontbreekt"))
@@ -117,12 +124,17 @@ def main():
             print(f"   !!  Foto's gaf een fout: {e}")
             ok = False
         if ok:
+            gelukt.append(naam)
             klaar = inbox / "_verwerkt"
             klaar.mkdir(exist_ok=True)
             shutil.move(str(src), str(klaar / naam))
         else:
             fouten += 1
     print(f"\n{len(mappen) - fouten}/{len(mappen)} inbox-map(pen) verwerkt.")
+    if a.auto and (gelukt or fouten):
+        tekst = (f"{len(gelukt)} post(s) klaar in Foto's" if gelukt else "") + (f", {fouten} met probleem" if fouten else "")
+        subprocess.run(["osascript", "-e", "on run argv\ndisplay notification (item 1 of argv) with title \"TikTok inbox\"\nend run",
+                        tekst.lstrip(", ")], capture_output=True)
     return 1 if fouten else 0
 
 
