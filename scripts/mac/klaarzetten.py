@@ -35,6 +35,17 @@ on run argv
   end tell
 end run
 """
+AS_NAMES = """
+on run argv
+  set out to ""
+  tell application "Photos"
+    repeat with n in (get name of every album whose name starts with (item 1 of argv))
+      set out to out & n & linefeed
+    end repeat
+  end tell
+  return out
+end run
+"""
 AS_IMPORT = """
 on run argv
   set albumName to item 1 of argv
@@ -63,6 +74,10 @@ def osa(script: str, *args: str) -> str:
 
 def album_count(name: str) -> int:
     return int(osa(AS_COUNT, name) or -1)
+
+
+def album_names(prefix: str):
+    return [n for n in osa(AS_NAMES, prefix).splitlines() if n]
 
 
 def find_posts(paths):
