@@ -1,0 +1,24 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter ExtraBold,82,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,3,2,80,80,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.00,Cap,,0,0,0,,If you've been waiting
+Dialogue: 0,0:00:01.00,0:00:02.10,Cap,,0,0,0,,for the {\c&H00C8FF&}Ninja{\c&HFFFFFF&} air fryer
+Dialogue: 0,0:00:02.10,0:00:03.05,Cap,,0,0,0,,to go on sale,
+Dialogue: 0,0:00:03.05,0:00:04.40,Cap,,0,0,0,,this is your sign.
+Dialogue: 0,0:00:04.56,0:00:05.95,Cap,,0,0,0,,The XXL dual zone
+Dialogue: 0,0:00:05.95,0:00:09.10,Cap,,0,0,0,,for just {\c&H00C8FF&}€104.99{\c&HFFFFFF&}?
+Dialogue: 0,0:00:09.25,0:00:10.25,Cap,,0,0,0,,Two drawers,
+Dialogue: 0,0:00:10.25,0:00:11.95,Cap,,0,0,0,,{\c&H00C8FF&}7.6 liters{\c&HFFFFFF&}.
+Dialogue: 0,0:00:12.00,0:00:12.95,Cap,,0,0,0,,Don't wait until
+Dialogue: 0,0:00:12.95,0:00:13.90,Cap,,0,0,0,,the price goes back up.
+Dialogue: 0,0:00:13.95,0:00:14.30,Cap,,0,0,0,,Tap the
+Dialogue: 0,0:00:14.30,0:00:15.80,Cap,,0,0,0,,{\c&H1E8CFF&}orange basket{\c&HFFFFFF&} now.
