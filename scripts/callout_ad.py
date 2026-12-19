@@ -131,7 +131,7 @@ def caption_image(text, highlight, accent_text=(255, 214, 0)):
     font = ImageFont.truetype(FONT_BOLD, 64)
     probe = ImageDraw.Draw(Image.new("L", (1, 1)))
     words = text.split()
-    hl = set((highlight or "").lower().split())
+    hl = {w.strip(".,!?") for w in (highlight or "").lower().split()}
     widths = [probe.textlength(w + " ", font=font) for w in words]
     total = int(sum(widths)) + 20
     img = Image.new("RGBA", (min(total, W - 40), 100), (0, 0, 0, 0))
