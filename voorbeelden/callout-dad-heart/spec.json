@@ -1,0 +1,80 @@
+{
+  "output": "video.mp4",
+  "duration": 11,
+  "fps": 30,
+  "accent": "#c8102e",
+  "product": "product.png",
+  "product_width": 0.5,
+  "product_center_y": 0.44,
+  "callouts": [
+    {
+      "t": 1.8,
+      "label": "Says what dads never hear",
+      "anchor": [
+        0.62,
+        0.22
+      ],
+      "side": "right",
+      "y": 0.25,
+      "tile": "tile1.jpg"
+    },
+    {
+      "t": 3.4,
+      "label": "Solid clear acrylic",
+      "anchor": [
+        0.08,
+        0.45
+      ],
+      "side": "left",
+      "y": 0.3,
+      "tile": "tile3.jpg"
+    },
+    {
+      "t": 5.0,
+      "label": "A message he'll keep",
+      "anchor": [
+        0.55,
+        0.58
+      ],
+      "side": "right",
+      "y": 0.52,
+      "tile": "tile2.jpg"
+    },
+    {
+      "t": 6.6,
+      "label": "Short note, big feelings",
+      "anchor": [
+        0.3,
+        0.78
+      ],
+      "side": "left",
+      "y": 0.58,
+      "tile": "tile4.jpg"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.2,
+      "end": 1.7,
+      "text": "He says he wants nothing",
+      "highlight": "nothing"
+    },
+    {
+      "start": 1.7,
+      "end": 4.8,
+      "text": "So give him this",
+      "highlight": "this"
+    },
+    {
+      "start": 4.8,
+      "end": 8.4,
+      "text": "Something he'll actually keep",
+      "highlight": "keep"
+    }
+  ],
+  "end_card": {
+    "t": 8.6,
+    "text": "Tap the orange basket",
+    "highlight": "basket"
+  }
+}
